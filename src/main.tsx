@@ -6,6 +6,7 @@ import { PreferencesProvider } from './hooks/usePreferences'
 import { UiProvider } from './hooks/useUi'
 import './styles/index.css'
 
+// El HTML prerenderizado (español) se sustituye al montar; createRoot reemplaza el contenido
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     {/* Respeta "reducir movimiento" del sistema en todas las animaciones de Motion */}

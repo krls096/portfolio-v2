@@ -22,7 +22,7 @@ function store(key: string, value: string) {
 
 export function PreferencesProvider({ children }: { children: ReactNode }) {
   // El script del <head> ya dejó el estado inicial en <html>; lo leemos de ahí
-  const root = document.documentElement
+  const root: HTMLElement = typeof document !== 'undefined' ? document.documentElement : ({ lang: 'es', classList: { contains: () => false }, dataset: {} } as unknown as HTMLElement)
   const [lang, setLang] = useState<Lang>(root.lang === 'en' ? 'en' : 'es')
   const [theme, setTheme] = useState<Theme>(root.classList.contains('light') ? 'light' : 'dark')
   const [backdrop, setBackdrop] = useState<Backdrop>(root.dataset.bg === 'photo' ? 'photo' : 'aurora')
