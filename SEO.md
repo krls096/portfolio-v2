@@ -27,7 +27,7 @@ sin constar; sin datos de Search Console para decidir con consultas reales.
   zona de servicio (Valencia y Castellón), email y teléfono, enlazado al
   Person; sección FAQ visible con schema `FAQPage` (precio orientativo,
   zona, plazos, qué necesita el cliente para empezar).
-- [ ] **F3 · Página de servicio: automatización en Valencia.**
+- [x] **F3 · Página de servicio: automatización en Valencia.**
   `/automatizacion-valencia` (URL a confirmar): H1 con la búsqueda,
   problema → sistema → caso de los pedidos → CTA WhatsApp. Enlace desde la
   home y en el sitemap.

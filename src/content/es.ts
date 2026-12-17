@@ -30,6 +30,7 @@ export const es: Content = {
     eyebrow: 'Servicios',
     title: 'Lo que hago',
     subtitle: 'Primero entiendo el problema. Después elijo o desarrollo la herramienta.',
+    pageLink: 'Automatización de procesos en Valencia →',
     more: 'Ver detalle técnico',
     less: 'Ocultar detalle',
     items: [

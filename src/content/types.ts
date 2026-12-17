@@ -26,6 +26,7 @@ export type Content = {
     eyebrow: string
     title: string
     subtitle: string
+    pageLink: string
     more: string
     less: string
     items: { title: string; body: string; detail: string; chips: string[] }[]

@@ -63,6 +63,11 @@ export function Services() {
           )
         })}
       </div>
+      <p className="mt-6">
+        <a href="/automatizacion-valencia/" className="text-sm font-medium text-accent-2 hover:text-fg">
+          {services.pageLink}
+        </a>
+      </p>
     </section>
   )
 }
