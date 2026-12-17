@@ -18,12 +18,12 @@ sin constar; sin datos de Search Console para decidir con consultas reales.
 
 ## Fases
 
-- [ ] **F1 · Medición y base técnica.** Verificar Search Console y Bing
+- [x] **F1 · Medición y base técnica.** Verificar Search Console y Bing
   Webmaster, enviar sitemap, quitar o corregir el `og:locale:alternate`,
   revisar rendimiento (Core Web Vitals) y accesibilidad básica. Sin cambios
   visibles. *Necesita: acceso al repo y a Search Console (o que Carlos
   pegue el código de verificación).*
-- [ ] **F2 · Datos estructurados y FAQ.** Añadir `ProfessionalService` con
+- [x] **F2 · Datos estructurados y FAQ.** Añadir `ProfessionalService` con
   zona de servicio (Valencia y Castellón), email y teléfono, enlazado al
   Person; sección FAQ visible con schema `FAQPage` (precio orientativo,
   zona, plazos, qué necesita el cliente para empezar).

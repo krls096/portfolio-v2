@@ -60,6 +60,7 @@ export type Content = {
     educationTitle: string
     education: { title: string; body: string; badge: string }[]
   }
+  faq: { eyebrow: string; title: string; items: { q: string; a: string }[] }
   contact: { title: string; body: string; whatsapp: string; email: string }
   footer: string
   chat: ChatContent
