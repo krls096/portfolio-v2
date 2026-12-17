@@ -31,7 +31,7 @@ sin constar; sin datos de Search Console para decidir con consultas reales.
   `/automatizacion-valencia` (URL a confirmar): H1 con la búsqueda,
   problema → sistema → caso de los pedidos → CTA WhatsApp. Enlace desde la
   home y en el sitemap.
-- [ ] **F4 · Página de servicio: agente IA para WhatsApp.**
+- [x] **F4 · Página de servicio: agente IA para WhatsApp.**
   `/agente-ia-whatsapp`: pedidos y atención por WhatsApp con IA, caso real
   de la distribuidora (+1.800 clientes), objeciones y CTA. Es la página que
   conecta con Umbral sin duplicar ponentlabs.com/umbral.
