@@ -30,6 +30,7 @@ export const en: Content = {
     eyebrow: 'Services',
     title: 'What I do',
     subtitle: 'First I understand the problem. Then I choose or build the tool.',
+    pageLink: 'Process automation in Valencia (in Spanish) →',
     more: 'See technical detail',
     less: 'Hide detail',
     items: [
