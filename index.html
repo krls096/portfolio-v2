@@ -44,19 +44,140 @@
 
     <!-- Datos estructurados para buscadores -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Carlos Cantos",
-        "alternateName": "Carlos Cantos Blasco",
-        "jobTitle": "Automation & AI Developer",
-        "url": "https://carlos.ponentlabs.com/",
-        "image": "https://carlos.ponentlabs.com/og.jpg",
-        "address": { "@type": "PostalAddress", "addressLocality": "Valencia", "addressCountry": "ES" },
-        "worksFor": { "@type": "Organization", "name": "Ponent Labs", "url": "https://ponentlabs.com" },
-        "knowsAbout": ["Automatización de procesos", "n8n", "Inteligencia artificial", "LLMs", "Docker", "PostgreSQL"],
-        "sameAs": ["https://www.linkedin.com/in/carlos-cantos-blasco-650023437/", "https://github.com/krls096"]
-      }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://carlos.ponentlabs.com/#carlos",
+      "name": "Carlos Cantos",
+      "alternateName": "Carlos Cantos Blasco",
+      "jobTitle": "Automation & AI Developer",
+      "url": "https://carlos.ponentlabs.com/",
+      "image": "https://carlos.ponentlabs.com/og.jpg",
+      "email": "contacto@ponentlabs.com",
+      "telephone": "+34644226771",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Valencia",
+        "addressCountry": "ES"
+      },
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Ponent Labs",
+        "url": "https://ponentlabs.com"
+      },
+      "knowsAbout": [
+        "Automatización de procesos",
+        "n8n",
+        "Inteligencia artificial",
+        "LLMs",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/carlos-cantos-blasco-650023437/",
+        "https://github.com/krls096"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://carlos.ponentlabs.com/#servicio",
+      "name": "Carlos Cantos · Automatización e IA",
+      "url": "https://carlos.ponentlabs.com/",
+      "image": "https://carlos.ponentlabs.com/og.jpg",
+      "email": "contacto@ponentlabs.com",
+      "telephone": "+34644226771",
+      "founder": {
+        "@id": "https://carlos.ponentlabs.com/#carlos"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Valencia"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Castellón"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Valencia",
+        "addressCountry": "ES"
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Automatización de procesos con n8n"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Agentes de IA para WhatsApp"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "IA aplicada a inmobiliarias"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://carlos.ponentlabs.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué tipo de procesos puedes automatizar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los repetitivos que hoy se hacen a mano: pedidos que llegan por WhatsApp, respuestas a clientes fuera de horario, pasar datos entre herramientas, avisos y seguimiento. Si se repite cada semana y sigue unas reglas, probablemente se puede automatizar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Trabajas solo en Valencia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mi zona es Valencia y Castellón, donde puedo sentarme contigo a ver cómo trabajas. El sistema en sí funciona igual de bien en remoto, así que si estás fuera también podemos hablar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito cambiar las herramientas que ya uso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Conecto las que ya tienes —WhatsApp, tu CRM, hojas de cálculo— y solo desarrollo lo que falta. En inmobiliarias, por ejemplo, Umbral se instala sobre el CRM que la agencia ya usa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tarda en estar funcionando?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende del proceso. Primero mido dónde se van las horas, monto un prototipo rápido y lo pruebas con casos reales antes de desplegarlo. En la primera conversación te digo si tiene solución y cómo la plantearía."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si el sistema falla?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo despliego en servidores propios, lo vigilo y lo mantengo. Si algo falla, me entero yo antes que tú, y las personas solo intervienen cuando el sistema tiene dudas."
+          }
+        }
+      ]
+    }
+  ]
+}
     </script>
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />

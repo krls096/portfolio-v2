@@ -164,6 +164,17 @@ export const en: Content = {
       { title: 'Microsoft AI-900 & AI-102', body: 'Azure AI certifications', badge: 'In progress' },
     ],
   },
+  faq: {
+    eyebrow: 'FAQ',
+    title: 'Before you write',
+    items: [
+      { q: 'What kind of processes can you automate?', a: 'The repetitive ones done by hand today: orders arriving on WhatsApp, replies to customers out of hours, moving data between tools, alerts and follow-up. If it repeats every week and follows rules, it can probably be automated.' },
+      { q: 'Do you only work in Valencia?', a: 'My area is Valencia and Castellón, where I can sit with you and see how you work. The system itself works just as well remotely, so if you are elsewhere we can still talk.' },
+      { q: 'Do I need to replace the tools I already use?', a: 'No. I connect the ones you have —WhatsApp, your CRM, spreadsheets— and only build what is missing. For real-estate agencies, for example, Umbral installs on top of the CRM the agency already uses.' },
+      { q: 'How long until it is up and running?', a: 'It depends on the process. First I measure where the hours go, build a quick prototype and you test it with real cases before deploying. In the first conversation I will tell you whether it can be solved and how I would approach it.' },
+      { q: 'What happens if the system fails?', a: 'I deploy it on my own servers, monitor it and maintain it. If something breaks, I find out before you do, and people only step in when the system is unsure.' },
+    ],
+  },
   contact: {
     title: 'What eats up hours of your week?',
     body: 'Tell me in two lines. If it can be solved, I’ll tell you how I’d approach it; and if it can’t, I’ll tell you that too.',

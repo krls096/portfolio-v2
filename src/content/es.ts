@@ -164,6 +164,17 @@ export const es: Content = {
       { title: 'Microsoft AI-900 y AI-102', body: 'Certificaciones de Azure AI', badge: 'En curso' },
     ],
   },
+  faq: {
+    eyebrow: 'Preguntas frecuentes',
+    title: 'Antes de escribirme',
+    items: [
+      { q: '¿Qué tipo de procesos puedes automatizar?', a: 'Los repetitivos que hoy se hacen a mano: pedidos que llegan por WhatsApp, respuestas a clientes fuera de horario, pasar datos entre herramientas, avisos y seguimiento. Si se repite cada semana y sigue unas reglas, probablemente se puede automatizar.' },
+      { q: '¿Trabajas solo en Valencia?', a: 'Mi zona es Valencia y Castellón, donde puedo sentarme contigo a ver cómo trabajas. El sistema en sí funciona igual de bien en remoto, así que si estás fuera también podemos hablar.' },
+      { q: '¿Necesito cambiar las herramientas que ya uso?', a: 'No. Conecto las que ya tienes —WhatsApp, tu CRM, hojas de cálculo— y solo desarrollo lo que falta. En inmobiliarias, por ejemplo, Umbral se instala sobre el CRM que la agencia ya usa.' },
+      { q: '¿Cuánto tarda en estar funcionando?', a: 'Depende del proceso. Primero mido dónde se van las horas, monto un prototipo rápido y lo pruebas con casos reales antes de desplegarlo. En la primera conversación te digo si tiene solución y cómo la plantearía.' },
+      { q: '¿Qué pasa si el sistema falla?', a: 'Lo despliego en servidores propios, lo vigilo y lo mantengo. Si algo falla, me entero yo antes que tú, y las personas solo intervienen cuando el sistema tiene dudas.' },
+    ],
+  },
   contact: {
     title: '¿Qué te quita horas cada semana?',
     body: 'Cuéntamelo en dos líneas. Si tiene solución, te digo cómo la plantearía; y si no la tiene, también te lo digo.',

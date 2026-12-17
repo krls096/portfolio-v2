@@ -7,6 +7,7 @@ import { Dock } from './components/glass/Dock'
 import { CaseStudy } from './components/sections/CaseStudy'
 import { Contact } from './components/sections/Contact'
 import { Experience } from './components/sections/Experience'
+import { Faq } from './components/sections/Faq'
 import { Hero } from './components/sections/Hero'
 import { Kpis } from './components/sections/Kpis'
 import { Method } from './components/sections/Method'
@@ -38,6 +39,7 @@ export default function App() {
         <Method />
         <Stack />
         <Experience />
+        <Faq />
         <Contact />
       </main>
 
