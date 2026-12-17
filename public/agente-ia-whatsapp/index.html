@@ -49,37 +49,29 @@
         ]
       }
     </script>
-    <style>
-      @font-face { font-family: Inter; src: url('/fonts/inter.woff2') format('woff2'); font-display: swap; }
-      @font-face { font-family: 'Inter Tight'; src: url('/fonts/inter-tight.woff2') format('woff2'); font-display: swap; }
-      body { margin: 0; background: #05070d; color: #f4f6fb; font-family: Inter, system-ui, sans-serif; line-height: 1.65; }
-      main { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
-      a { color: #ff8a3d; }
-      .eyebrow { color: #ff8a3d; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
-      h1, h2 { font-family: 'Inter Tight', Inter, sans-serif; letter-spacing: -.02em; line-height: 1.1; }
-      h1 { font-size: clamp(34px, 6vw, 54px); margin: 12px 0 20px; }
-      h2 { font-size: 28px; margin: 48px 0 12px; }
-      p, li { color: #c3cad9; font-size: 17px; }
-      .cta { display: inline-block; margin-top: 28px; background: #ff6a1a; color: #140a02; font-weight: 700; text-decoration: none; padding: 14px 26px; border-radius: 999px; }
-      .card { border: 1px solid #232b3d; border-radius: 20px; padding: 24px; margin-top: 24px; background: #0a0f1c; }
-      footer { margin-top: 64px; font-size: 14px; color: #8b94a9; }
-    </style>
+    <link rel="stylesheet" href="/servicios.css" />
   </head>
   <body>
+    <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}})()</script>
+    <div class="ambient" aria-hidden="true"><div class="aurora-blob a"></div><div class="aurora-blob b"></div><div class="aurora-blob c"></div></div>
+    <header class="site"><div class="bar">
+      <a class="logo glass" href="/">Carlos<span>.</span></a>
+      <a class="back glass" href="/">← Volver</a>
+    </div></header>
     <main>
       <p class="eyebrow">Agente de IA · WhatsApp</p>
       <h1>Agente de IA para WhatsApp</h1>
-      <p>Soy <a href="/">Carlos Cantos</a>, fundador de Ponent Labs. Construyo agentes de IA que atienden el WhatsApp de tu negocio al momento —también fuera de horario— y dejan cada pedido o consulta registrada donde tiene que estar, sin que nadie copie nada a mano.</p>
+      <p class="lead">Soy <a href="/">Carlos Cantos</a>, fundador de Ponent Labs. Construyo agentes de IA que atienden el WhatsApp de tu negocio al momento —también fuera de horario— y dejan cada pedido o consulta registrada donde tiene que estar, sin que nadie copie nada a mano.</p>
 
-      <h2>Qué hace el agente</h2>
+      <section class="block card glass"><h2>Qué hace el agente</h2>
       <ul>
         <li><strong>Lee el mensaje y entiende qué piden:</strong> identifica al cliente, el producto o la consulta, aunque escriban como escriben los clientes de verdad.</li>
         <li><strong>Responde con tus datos:</strong> precios, disponibilidad o estado del pedido desde tu base de datos o tu CRM, no inventando.</li>
         <li><strong>Registra todo:</strong> el pedido o la consulta quedan guardados y con seguimiento, no perdidos en un chat.</li>
         <li><strong>Pide ayuda cuando duda:</strong> si no lo tiene claro, pasa la conversación a una persona con el contexto ya resumido.</li>
-      </ul>
+      </ul></section>
 
-      <div class="card">
+      <div class="card glass">
         <h2 style="margin-top:0">Un caso real: pedidos solos</h2>
         <p>Una distribuidora recibía cientos de pedidos al mes por WhatsApp y alguien tenía que copiarlos a mano. El agente que desarrollé los leía, identificaba cliente y producto y los registraba en la base de datos: gestionó los pedidos de <strong>+1.800 clientes</strong> sin intervención manual, con revisión humana solo en los casos dudosos.</p>
       </div>
