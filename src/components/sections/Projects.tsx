@@ -109,8 +109,8 @@ export function Projects() {
     ponent: <PonentArt />,
     pipeline: (
       <div className="mb-6 grid grid-cols-2 gap-3">
-        <LazyVideo src="/media/reel-space.mp4" poster="/media/reel-space-poster.webp" label={by.pipeline.title} className="aspect-[9/16] rounded-2xl" />
-        <LazyVideo src="/media/reel-engine.mp4" poster="/media/reel-engine-poster.webp" label={by.pipeline.title} className="aspect-[9/16] rounded-2xl" />
+        <LazyVideo src="/media/reel-umbral-1.mp4" poster="/media/reel-umbral-1-poster.webp" label={by.pipeline.title} className="aspect-[9/16] rounded-2xl" />
+        <LazyVideo src="/media/reel-umbral-2.mp4" poster="/media/reel-umbral-2-poster.webp" label={by.pipeline.title} className="aspect-[9/16] rounded-2xl" />
       </div>
     ),
     // El clip crece hasta igualar la altura de la tarjeta del pipeline (horizontal, se puede recortar)
